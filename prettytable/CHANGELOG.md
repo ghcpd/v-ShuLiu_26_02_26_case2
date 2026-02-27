@@ -1,5 +1,7 @@
 # PrettyTable 1.0.1 and newer
 
+- Added public `add_divider()` method and `divider` argument on `add_row` to simplify inserting section dividers.
+
 See GitHub Releases:
 
 - https://github.com/prettytable/prettytable/releases
