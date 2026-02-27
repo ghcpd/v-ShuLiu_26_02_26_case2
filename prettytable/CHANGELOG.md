@@ -4,6 +4,8 @@ See GitHub Releases:
 
 - https://github.com/prettytable/prettytable/releases
 
+- Added `PrettyTable.add_divider()` method to insert a divider line between rows.
+
 # PrettyTable 1.0 - October 4, 2020
 
 - Dropped support for EOL Python 2.4-2.6 and 3.0-3.4.
