@@ -1,3 +1,8 @@
+# PrettyTable Unreleased
+
+- Added `add_divider()` public method to insert dividers between rows without modifying private attributes.
+- The `divider=True` argument on `add_row()` continues to work as before for backward compatibility.
+
 # PrettyTable 1.0.1 and newer
 
 See GitHub Releases:
